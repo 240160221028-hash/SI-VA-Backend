@@ -3,7 +3,7 @@
   "info": {
     "title": "Sistem Informasi Akademik — Mahasiswa API",
     "version": "1.0.0",
-    "description": "Kontrak OpenAPI 3.1.0 untuk mini project Kelompok 3 SI-VA (Sistem Informasi Akademik / Manajemen Data Mahasiswa) berdasarkan implementasi aktual Pertemuan 12 dan test suite Pertemuan 13."
+    "description": "Kontrak OpenAPI 3.1.0 untuk mini project Kelompok 2 SI-VA (Sistem Informasi Akademik / Manajemen Data Mahasiswa) berdasarkan implementasi aktual Pertemuan 12 dan test suite Pertemuan 13."
   },
   "servers": [
     {
