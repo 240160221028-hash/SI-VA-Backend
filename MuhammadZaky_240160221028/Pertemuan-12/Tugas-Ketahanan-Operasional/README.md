@@ -9,7 +9,7 @@
 - **Kelas:** SI-VA
 - **Mata Kuliah:** Pemrograman Backend Web Framework
 - **Studi Kasus:** Sistem Informasi Akademik / Manajemen Data Mahasiswa
-- **Kelompok:** 3
+- **Kelompok:** 2
 - **Anggota Kelompok:**
   - Muhammad Zaky
   - Alya Ayu Meysha

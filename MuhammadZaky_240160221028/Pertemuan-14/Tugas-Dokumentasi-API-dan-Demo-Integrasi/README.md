@@ -6,7 +6,7 @@
 ## 1. Identitas
 - **Nama Mahasiswa:** Muhammad Zaky
 - **Kelas:** SI-VA
-- **Kelompok:** 3
+- **Kelompok:** 2
 - **Anggota Kelompok:**
   1. Muhammad Zaky
   2. Alya Ayu Meysha

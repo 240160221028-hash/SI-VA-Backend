@@ -7,7 +7,7 @@
 - **Nama Mahasiswa:** Muhammad Zaky
 - **NIM:** 240160221028
 - **Kelas:** SI-VA
-- **Kelompok:** 3
+- **Kelompok:** 2
 - **Anggota Kelompok:**
   1. Muhammad Zaky
   2. Alya Ayu Meysha
